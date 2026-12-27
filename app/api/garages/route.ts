@@ -2,10 +2,10 @@ import { connection } from "next/server";
 import { parseGarages } from "@/lib/parseGarages";
 
 const SOURCE_URL = "https://services.utdallas.edu/transit/garages/_code.php";
-// UTD's page is slow: 5 to 19 seconds when measured in December 2026.
-const TIMEOUT_MS = 30_000;
+// UTD's page is slow: usually 5 to 30 seconds when measured in December 2026.
+const TIMEOUT_MS = 45_000;
 
-export const maxDuration = 45;
+export const maxDuration = 60;
 
 export async function GET() {
   // Never prerender: counts must come from a real request, not from the build.

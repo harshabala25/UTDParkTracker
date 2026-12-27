@@ -60,7 +60,7 @@ export function GarageDashboard() {
               (Dallas time)
             </>
           ) : loading ? (
-            "Getting live counts from UTD. This can take up to 20 seconds."
+            "Getting live counts. UTD’s site can be slow, so this may take up to a minute."
           ) : (
             "No counts available"
           )}
